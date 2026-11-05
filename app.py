@@ -35,6 +35,18 @@ APPS = [
         "url": "https://fichajes-topredes.streamlit.app/",
         "icono": "⏱️",
     },
+    {
+        "titulo": "Seguimiento presupuestos Top Redes",
+        "descripcion": "Crea mensaje de seguimiento para whatsapp y marca estado presupuestos.",
+        "url": "https://topredesseguimiento.streamlit.app/",
+        "icono": "💰",
+    },
+    {
+        "titulo": "Captación Ayuntamientos SOS MADERA",
+        "descripcion": "Contactar con Ayuntamientos para presentación de servicios",
+        "url": "https://sosmaderayuntamientos.streamlit.app/",
+        "icono": "🏤",
+    },
 ]
 
 ALTURA_TARJETA = 200   # px: altura total de cada tarjeta
