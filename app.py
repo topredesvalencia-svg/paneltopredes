@@ -32,7 +32,7 @@ APPS = [
     {
         "titulo": "Fichador Top Redes",
         "descripcion": "Registro de jornada y fichajes del equipo.",
-        "url": "https://fichajes-topredes.streamlit.app/",
+        "url": "https://fichajes.streamlit.app/",
         "icono": "⏱️",
     },
     {
