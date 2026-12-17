@@ -18,6 +18,12 @@ APPS = [
         "icono": "🧾",
     },
     {
+        "titulo": "Business Analytics",
+        "descripcion": "Analiza costes y beneficios de SOS Madera y de Top Redes.",
+        "url": "https://businessanalyticstr.streamlit.app/",
+        "icono": "🪙",
+    },
+    {
         "titulo": "Presupuestos Top Redes",
         "descripcion": "Crear presupuestos para clientes.",
         "url": "https://presupuestostopredes.streamlit.app/",
